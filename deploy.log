@@ -1,0 +1,96 @@
+== Logs ==
+  ResourceNFT1155: 0x9c9c576A3AeC413b9e4594904596AA25A5dB1Fb9
+  ItemNFT721     : 0x9623852A28d79295f737d823164Ce8AA93A859D5
+  MagicToken     : 0xf54B4f0cb249Ae4529874418D925f5c73a323324
+  CraftingSearch : 0xc18456F17312dDEDD5391180Cf18b2eFa589D920
+  Marketplace    : 0x7107023A94E28004B399CBC3A330cD0898C0533C
+  Admin          : 0xf7F6a92492378f8017CE7f2cA1164Bfc5333acaF
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 2625
+
+Estimated gas price: 51.59780352 gwei
+
+Estimated total gas used for script: 7326545
+
+Estimated amount required: 0.3780336293904384 ETH
+
+==========================
+
+##### 2625
+✅  [Success] Hash: 0xb79d02dfabe4b5236aceea712f20dbc8b9b5bfa38f3f7297f9405808420f73ec
+Block: 41836162
+Paid: 0.00249109035614208 ETH (48279 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0x45114e98f38d372aec6ed96e725eb3aa4ed1d2d672b9a72148cbd09a940997ae
+Contract Address: 0x9c9c576A3AeC413b9e4594904596AA25A5dB1Fb9
+Block: 41836162
+Paid: 0.07009040470376448 ETH (1358399 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0xc2ae3588845d2832423ba4a57c8da4b87447b2715c972d84ad4f185ed897d4ba
+Block: 41836162
+Paid: 0.00249284468146176 ETH (48313 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0x31c8f75591a4cc4f0d3edde00cc002239bce6e3b188251d73f43262546d8d58e
+Block: 41836162
+Paid: 0.00249284468146176 ETH (48313 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0x55442fea7c2ba2a7c8bdf973910f6a4015f3d1d8b0b1306123ee70c56fdaaaf0
+Block: 41836162
+Paid: 0.00249170952978432 ETH (48291 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0xc0fb988163ee6f92012447271c1ddf32c1b88276b2d7d8f20dd97f09a4236434
+Contract Address: 0x9623852A28d79295f737d823164Ce8AA93A859D5
+Block: 41836162
+Paid: 0.06399680730365952 ETH (1240301 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0xfdd7fc3e38e4c3317bf5009509cf82f534abe7332faec4a597633abede89880d
+Contract Address: 0xf54B4f0cb249Ae4529874418D925f5c73a323324
+Block: 41836162
+Paid: 0.0385727119884288 ETH (747565 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0xd47e210b6f4b8234c6bec1a813b9b6dbc5315e577d4f38fd491fd7397c90be42
+Contract Address: 0xc18456F17312dDEDD5391180Cf18b2eFa589D920
+Block: 41836162
+Paid: 0.0695218485067776 ETH (1347380 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0xf64e59e89e63781a338f3afc90e5d83e42e88ed44a9eab56dcae83b912b3ac5a
+Contract Address: 0x7107023A94E28004B399CBC3A330cD0898C0533C
+Block: 41836162
+Paid: 0.030627166224384 ETH (593575 gas * 51.59780352 gwei)
+
+
+##### 2625
+✅  [Success] Hash: 0x730c3fb7d686596b69a45432eb27ad2b825c9aac41c727f144c66bc19163a2f1
+Block: 41836162
+Paid: 0.00249222550781952 ETH (48301 gas * 51.59780352 gwei)
+
+✅ Sequence #1 on 2625 | Total Paid: 0.28526965348368384 ETH (5528717 gas * avg 51.59780352 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/d/kma2025/defi/whitechain/broadcast/Deploy.s.sol/2625/run-latest.json
+
+Sensitive values saved to: /mnt/d/kma2025/defi/whitechain/cache/Deploy.s.sol/2625/run-latest.json
